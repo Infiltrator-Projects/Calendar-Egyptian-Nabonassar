@@ -1,0 +1,15 @@
+Thoth
+Phaophi
+Hathyr
+Choiak
+Tybi
+Mecheir
+Phamenoth
+Pharmouthi
+Pachons
+Payni
+Epiphi
+Mesore
+Epagomenal days
+%d %s %lld %s
+%d %s %lld

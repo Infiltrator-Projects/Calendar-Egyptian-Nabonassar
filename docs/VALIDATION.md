@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `222148e2ed74`. See the [current build and test](../README.md#build-and-test).
+
 # Egyptian Nabonassar Era Calendar — copy validation
 
 ## Completed checks

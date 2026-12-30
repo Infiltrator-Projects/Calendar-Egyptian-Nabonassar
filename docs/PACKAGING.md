@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `222148e2ed74`. See the [current packaging](../README.md#packaging).
+
 # Egyptian Nabonassar Era Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-egyptian-nabonassar`.
