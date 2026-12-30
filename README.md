@@ -4,6 +4,7 @@ The Egyptian civil year consisted of three seasons, Akhet, Peret and Shemu, each
 
 The InfiltratorOS calendar resource `egyptian-nabonassar` implements the rules in the [Egyptian Nabonassar Era Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
+- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=15) from page 15
 - [Source history](SOURCE.md)
 
 ## Build and verify
