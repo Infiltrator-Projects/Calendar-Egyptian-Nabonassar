@@ -2,11 +2,8 @@
 
 The Egyptian civil year consisted of three seasons, Akhet, Peret and Shemu, each containing four months. Five additional days completed the year. The era of Nabonassar gives astronomers a continuous count independent of changes of ruler. Its starting alignment is Julian 26 February 747 BCE, astronomical year −746.
 
-The InfiltratorOS calendar resource `egyptian-nabonassar` implements the [Egyptian Nabonassar Era Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `egyptian-nabonassar` implements the rules in the [Egyptian Nabonassar Era Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify
