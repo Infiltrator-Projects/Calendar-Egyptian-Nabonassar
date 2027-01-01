@@ -22,7 +22,6 @@
   "model": "For arithmetic year y, month m and day d, JDN = 1448638+365*(y-1)+30*(m-1)+d-1. Month 13 allows only days 1–5. The inverse uses floor division of JDN-1448638 by 365, with a nonnegative remainder giving the day within the year. Signed day-coordinate extremes must be rejected if conversion cannot round-trip.",
   "limits": "This is Ptolemaic-era Nabonassar reckoning, not the later Coptic leap-year calendar or a reconstruction of all pharaonic regnal dates.",
   "sources": [
-    "https://www.timeanddate.com/calendar/coptic-calendar.html",
     "https://github.com/Infiltrator-Projects/Calendar-Egyptian-Nabonassar",
     "Model evidence: https://github.com/Infiltrator-Projects/Calendar-Egyptian-Nabonassar/blob/main/docs/MODEL.md"
   ]
