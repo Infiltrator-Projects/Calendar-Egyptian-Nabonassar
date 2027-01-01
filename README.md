@@ -23,3 +23,7 @@ The portable resource is `build/Egyptian Nabonassar Era Calendar.so`. Use `make 
 ## Model boundary
 
 A regnal date needs a king list and accession convention. This resource supplies the continuous era. The Alexandrian intercalation, local observations of Sirius and lunar festivals lie outside that count.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Egyptian Nabonassar Era.so` and `/System/Resources/Manuals/Calendars/Egyptian Nabonassar Era.pdf`. The package identifier remains `calendar-egyptian-nabonassar`.
